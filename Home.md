@@ -55,6 +55,9 @@ Asennuksen jälkeen palvelimeen voi avata yhteyden isäntäkäyttöjärjestelmä
 Ensimmäisellä kerralla luodaan käyttäjätunnus ja salasana tai pelkkä salasana, mikäli ei haluta käyttää ulkopuolista verkkoa kirjautumiseen.
 ![Kuva käyttöönoton ensimmäisestä vaiheesta](https://github.com/Raision-seudun-koulutuskuntayhtyma/UnifiOsServerAsennus/blob/main/Docs/Pictures/Kuva1.png)
 
+![Käyttöönoton toinen vaihe](https://github.com/Raision-seudun-koulutuskuntayhtyma/UnifiOsServerAsennus/blob/main/Docs/Pictures/Kuva2.png)
+
+![Valmis palvelin](https://github.com/Raision-seudun-koulutuskuntayhtyma/UnifiOsServerAsennus/blob/main/Docs/Pictures/Kuva3.png)
 
 
 
