@@ -48,7 +48,12 @@ INFO
     
 UniFi OS Server is running at: https://192.168.231.128:11443/
 ```
+Asennuksen jälkeen palvelimeen voi avata yhteyden isäntäkäyttöjärjestelmästä käyttämällä virtuaalikoneen IP-osoitetta ja porttinumeroa. Palvelimella on itseallekirjoitettu varmenne, joten selain vaatii sivun hyväksymisen.
 
+## UniFi OS Server -palvelimen käyttöönotto
+
+Ensimmäisellä kerralla luodaan käyttäjätunnus ja salasana tai pelkkä salasana, mikäli ei haluta käyttää ulkopuolista verkkoa kirjautumiseen.
+![Kuva käyttöönoton ensimmäisestä vaiheesta](https://github.com/Raision-seudun-koulutuskuntayhtyma/UnifiOsServerAsennus/blob/main/Docs/Pictures/Kuva1.png)
 
 
 
