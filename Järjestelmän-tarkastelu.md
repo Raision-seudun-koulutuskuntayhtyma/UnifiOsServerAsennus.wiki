@@ -20,5 +20,5 @@ Yleisesti tietoja konteista voi hakea esim. seuraavasti:
 
 | Toiminto | Komento
 |---|---|
-Listaus konteista | ´podman ps -a`
+Listaus konteista | `podman ps -a`
 Kontin käyttämät portit | `podman port uosserver`
