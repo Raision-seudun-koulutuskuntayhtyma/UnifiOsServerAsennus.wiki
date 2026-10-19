@@ -53,11 +53,17 @@ Asennuksen jälkeen palvelimeen voi avata yhteyden isäntäkäyttöjärjestelmä
 ## UniFi OS Server -palvelimen käyttöönotto
 
 Ensimmäisellä kerralla luodaan käyttäjätunnus ja salasana tai pelkkä salasana, mikäli ei haluta käyttää ulkopuolista verkkoa kirjautumiseen.
+
 ![Kuva käyttöönoton ensimmäisestä vaiheesta](https://github.com/Raision-seudun-koulutuskuntayhtyma/UnifiOsServerAsennus/blob/main/Docs/Pictures/Kuva1.png)
+
+_Palvelimelle annetaan sopiva nimi._
 
 ![Käyttöönoton toinen vaihe](https://github.com/Raision-seudun-koulutuskuntayhtyma/UnifiOsServerAsennus/blob/main/Docs/Pictures/Kuva2.png)
 
+_Määritellään sähköpostiosoite salasana tai pelkkä salasana, jos ei otetta etähallintaa mahdollistavaa Ubiquiti-tiliä käyttöön._
+
 ![Valmis palvelin](https://github.com/Raision-seudun-koulutuskuntayhtyma/UnifiOsServerAsennus/blob/main/Docs/Pictures/Kuva3.png)
+_Valmiin palvelimen käyttöliittymä ilman tukiasemia_
 
 
 
