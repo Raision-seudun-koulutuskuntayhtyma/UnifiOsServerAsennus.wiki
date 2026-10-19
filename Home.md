@@ -3,6 +3,10 @@ Luodaan Debian 13 virtuaalikone oletusasetuksin.
 
 | Asetus | Arvo |
 |---|---|
+Prosessorit / ytimet | 2
+RAM | 2 GB
+Levytila | 40 GB
+Verkkokortti | NAT (VMNet 2) asennuksen aikana
 
 ## Toimet käyttöjärjestelmän asentamisen jälkeen
 
@@ -19,7 +23,33 @@ apt install curl
 ```bash
 apt install podman
 ```
-4. Haetaan **UniFi OS Server** osoitteesta https://ui.com/download ja valitaan sivulta oikea versio (Linux AMD / x86)
+4. Haetaan selaimella **UniFi OS Server** osoitteesta https://ui.com/download ja valitaan sivulta oikea versio (Linux x64)
+
+5. Annetaan asennuspaketille suoritusoikeudet:
+```bash
+chmod +x /home/mikav/Lataukset/5172-linux-x64-5.1.42-12e9e3cf-8f8b-4e54-928c-76b80a10c8a4.42-x64
+```
+> ⚠️ tiedoston nimi voi olla erilainen, selvitä se ennen komennon antamista, esim. `ls`-komennolla. Voit kirjoittaa osan tiedoston nimen alusta ja painaa sarkain-näppäintä.
+
+6. Suorita asennus Lataukset kansiosta:
+```bash
+./5172-linux-x64-5.1.42-12e9e3cf-8f8b-4e54-928c-76b80a10c8a4.42-x64
+```
+Asennuksen jälkeen nähdään seuraava ohje:
+```
+INFO 
+    !!! INSTALLATION COMPLETE !!!
+    To grant permission for a user to run 'uosserver' commands:
+    -> Add the user to the 'uosserver' group:
+       usermod -aG uosserver <username>
+    -> Then log out and log back in for the changes to take effect.
+    To get started with available commands, run:
+       uosserver help
+    
+UniFi OS Server is running at: https://192.168.231.128:11443/
+```
+
+
 
 
 
