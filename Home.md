@@ -23,7 +23,18 @@ apt install curl
 ```bash
 apt install podman
 ```
-4. Haetaan selaimella **UniFi OS Server** osoitteesta https://ui.com/download ja valitaan sivulta oikea versio (Linux x64)
+4. Haetaan selaimella **UniFi OS Server** osoitteesta https://ui.com/download ja valitaan sivulta oikea versio (Linux x64) tai suoritetaan lataus `curl`-komennolla:
+
+```bash
+curl -o https://fw-download.ubnt.com/data/unifi-os-server/5172-linux-x64-5.1.42-12e9e3cf-8f8b-4e54-928c-76b80a10c8a4.42-x64
+```
+Asennuksen voi myös tehdä komennolla:
+
+```bash
+wget https://fw-download.ubnt.com/data/unifi-os-server/5172-linux-x64-5.1.42-12e9e3cf-8f8b-4e54-928c-76b80a10c8a4.42-x64
+```
+
+> ⚠️ Tarkista ennen komentojen antamista sivulta `https://ui.com/download` asennustiedoston viimeisimmän version nimi.
 
 5. Annetaan asennuspaketille suoritusoikeudet:
 ```bash
