@@ -11,7 +11,7 @@ Jos palvelu ei ole käynnissä komento kertoo yleensä todennäköisen syyn, jon
 
 Palvelu on Podman-kontti, johon voi muodostaa pääteyhteyden:
 ```bash
-sudo -ui uosserver bash
+sudo -iu uosserver bash
 ```
 
 > 💡 Sudo-komentojen antamista varten käyttäjä pitää lisätä sudoers-ryhmään `usermod -aG sudo mikav`, jossa `mikav` on käyttäjä, jolle oikeudet annetaan. Yleisenä turvallisuusohjeena kannattaa välttää toimintojen suorittamista `root`-käyttäjänä. 
