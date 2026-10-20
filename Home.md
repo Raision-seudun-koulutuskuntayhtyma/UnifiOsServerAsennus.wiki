@@ -42,7 +42,7 @@ chmod +x /home/mikav/Lataukset/5172-linux-x64-5.1.42-12e9e3cf-8f8b-4e54-928c-76b
 ```
 > ⚠️ tiedoston nimi voi olla erilainen, selvitä se ennen komennon antamista, esim. `ls`-komennolla. Voit kirjoittaa osan tiedoston nimen alusta ja painaa sarkain-näppäintä.
 
-6. Suorita asennus Lataukset kansiosta:
+6. Suorita asennus Lataukset kansiosta tai, jos käytit `curl` tai `wget` -komentoa, hakemistosta, jossa olet:
 ```bash
 ./5172-linux-x64-5.1.42-12e9e3cf-8f8b-4e54-928c-76b80a10c8a4.42-x64
 ```
